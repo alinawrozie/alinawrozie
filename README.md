@@ -24,6 +24,10 @@ Here are some ideas to get you started:
 🧠 **Cloud & AI Engineer** | Kubernetes & Containerization | DevOps | AI  
 🌍 **Based in London, UK** | No Sponsorship Needed  
 
+* 💼 **LinkedIn:** [linkedin.com/in/ali-nawrozie](https://linkedin.com/in/ali-nawrozie)
+* 🌐 **Live Portfolio:** [nawrozie.com](https://nawrozie.com)
+* 📧 **Email:** [alinawrozie@gmail.com](mailto:alinawrozie@gmail.com)
+
 ---
 
 ### 🧑‍💻 About Me
